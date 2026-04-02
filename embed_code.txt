@@ -1,0 +1,11 @@
+Video URL:
+https://lasnfrsn2.github.io/player/?list=https://raw.githubusercontent.com/lasnfrsn2/f8dfcfae338b8dd6/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lasnfrsn2.github.io/player/?list=https://raw.githubusercontent.com/lasnfrsn2/f8dfcfae338b8dd6/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/f54ef409483b0905d721bee0e01e5306.ass
+  - eng (Full Subtitles [CR]): https://user-images.lasyhost.tech/subtitles/ba0bdfbee55a2752103188ef7ead0fcb.ass
+  - eng (Signs/Songs [CR]): https://user-images.lasyhost.tech/subtitles/b3250aff3d04b7e20dd65a71ae12efda.ass
+  - eng (Dub (SDH) [CR]): https://user-images.lasyhost.tech/subtitles/0235c7b02ea936a5c89272b5eb36968c.ass
